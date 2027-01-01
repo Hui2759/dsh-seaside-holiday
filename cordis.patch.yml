@@ -1,0 +1,4 @@
+# 海滨假日 bundle patch. The row name matches the Host module's exported name.
+- insert:
+    - id: seaside-holiday
+      name: dsh-seaside-holiday
