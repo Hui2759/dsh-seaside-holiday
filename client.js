@@ -21,7 +21,7 @@
       const h = React.createElement
       const { useCallback, useEffect, useRef, useState } = React
 
-      const VERSION = '1.0.0'
+      const VERSION = '1.0.1'
       const CSS_URL = `/.dsh-seaside-holiday/theme.css?v=${VERSION}`
       const PET_URL = '/.dsh-seaside-holiday/assets/pet.webp'
       const NAMESPACE = 'seaside-holiday'
@@ -379,7 +379,7 @@
         return { frame, sidebar, center, conversation, header, body }
       }
 
-      function stamp(root, poster) {
+      function stamp() {
         const targets = collectTargets()
         setAttr(targets.frame, 'data-seaside-frame')
         setAttr(targets.sidebar, 'data-seaside-sidebar')
@@ -387,10 +387,6 @@
         setAttr(targets.conversation, 'data-seaside-conversation')
         setAttr(targets.header, 'data-seaside-header')
         setAttr(targets.body, 'data-seaside-body')
-
-        const phase = targets.conversation?.getAttribute('data-phase') === 'hero' ? 'hero' : 'chat'
-        root.setAttribute('data-seaside-phase', phase)
-        if (poster && !poster.isConnected) document.body.appendChild(poster)
       }
 
       function clearTags() {
@@ -445,41 +441,31 @@
               root.removeAttribute('data-seaside-holiday')
               root.removeAttribute('data-seaside-pet')
               root.removeAttribute('data-seaside-bighead')
-              root.removeAttribute('data-seaside-phase')
             }
           })
 
           ctx.effect(() => {
-            const poster = document.createElement('div')
-            poster.id = 'seaside-holiday-poster'
-            poster.setAttribute('aria-hidden', 'true')
-            document.body.appendChild(poster)
-
             const schedule = () => {
               if (raf !== 0) return
               raf = window.requestAnimationFrame(() => {
                 raf = 0
-                stamp(root, poster)
+                stamp()
               })
             }
             let raf = 0
-            stamp(root, poster)
+            stamp()
 
             const observer = new MutationObserver(schedule)
             observer.observe(document.body, {
               childList: true,
               subtree: true,
-              attributes: true,
-              attributeFilter: ['data-phase'],
             })
             schedule()
 
             return () => {
               observer.disconnect()
               if (raf !== 0) window.cancelAnimationFrame(raf)
-              poster.remove()
               clearTags()
-              root.removeAttribute('data-seaside-phase')
             }
           })
 

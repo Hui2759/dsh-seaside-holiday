@@ -16,8 +16,8 @@ feat(registry): add 海滨假日
 
 - 名称：海滨假日 / Seaside Holiday
 - 仓库：https://github.com/Hui2759/dsh-seaside-holiday
-- 包：`dsh-seaside-holiday@1.0.0`
-- 类别：`skin`（内置可拖动桌宠、侧栏大头贴和首页假日明信片）
+- 包：`dsh-seaside-holiday@1.0.1`
+- 类别：`skin`（内置可拖动桌宠和侧栏大头贴）
 - 预览图：仓库内 `docs/screenshots/light.webp`、`docs/screenshots/dark.webp`（README 与 `screenshots.json` 均有引用）
 - 许可：代码 MIT，美术素材来自作者提供的图片，单独见 `NOTICE.md`
 

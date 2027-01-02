@@ -1,6 +1,6 @@
 # Seaside Holiday
 
-A sunny seaside shota-boy theme for the DeepSeek Harness Web UI: light and dark beach wallpapers, chibi boy big-head stickers, a draggable built-in pet, and a holiday postcard brought back from the coast.
+A sunny seaside shota-boy theme for the DeepSeek Harness Web UI: light and dark beach wallpapers, chibi boy big-head stickers, and a draggable built-in pet.
 
 Author: Hui2759 · Repository: <https://github.com/Hui2759/dsh-seaside-holiday>
 
@@ -12,7 +12,6 @@ Author: Hui2759 · Repository: <https://github.com/Hui2759/dsh-seaside-holiday>
 - **Beach wallpapers**: a sunny beach in light mode and a pool-party scene in dark mode, each with its own readability veil.
 - **Big-head stickers**: the sidebar's decorative area shows a large Q-version shota-boy bust, plus a matching theme avatar.
 - **Built-in pet**: a chibi shota-boy pet floats in the lower-left of the main pane. It sways gently, greets you when clicked, and can be dragged; its position is remembered. The theme settings can hide it or put it back at its default position.
-- **Holiday postcard**: a tall portrait is washi-taped to the hero page of a new chat and folds away automatically when a conversation starts.
 - **Seaside glass panels**: the sidebar, main pane and composer use translucent sea-mist glass with coral primary actions; message bubbles, code blocks, scrollbars and text selection are recolored in sea blue and sand white.
 - **Light/dark aware**: follows the Harness light and dark themes without overriding semantic state colors.
 - **Islands-friendly**: tested with `dsh-islands-ui`; a basic fallback exists for the classic shell.
@@ -42,7 +41,7 @@ Pet: click for another line of dialogue, or hold and drag to move it; the positi
 ## Artwork and license
 
 - Theme code: MIT, see `LICENSE`.
-- Character and background artwork comes from four illustrations supplied by the user and is documented separately in `NOTICE.md`. AI-generated artwork rights for commercial redistribution should be confirmed by the publisher; the MIT grant does not cover the artwork.
+- Character and background artwork comes from three illustrations supplied by the user and is documented separately in `NOTICE.md`. AI-generated artwork rights for commercial redistribution should be confirmed by the publisher; the MIT grant does not cover the artwork.
 - Design inspiration comes from common whale-girl community themes in the DSH Skin Market (large character art, sidebar Q-version art, built-in decorations and pets). No code or artwork from those projects was copied.
 
 ## Development

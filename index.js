@@ -29,7 +29,6 @@ const FILES = new Map([
   ['/assets/night-bg.webp', { file: 'assets/night-bg.webp', type: 'image/webp' }],
   ['/assets/pet.webp', { file: 'assets/pet.webp', type: 'image/webp' }],
   ['/assets/bighead.webp', { file: 'assets/bighead.webp', type: 'image/webp' }],
-  ['/assets/poster.webp', { file: 'assets/poster.webp', type: 'image/webp' }],
   ['/assets/icon.webp', { file: 'assets/icon.webp', type: 'image/webp' }],
 ])
 

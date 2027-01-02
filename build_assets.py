@@ -108,13 +108,7 @@ def build() -> None:
     night.thumbnail((1800, 1800), Image.Resampling.LANCZOS)
     save_webp(night, 'night-bg.webp', quality=86)
 
-    # 5. Tall holiday portrait used as the hero postcard.
-    poster = Image.open(SRC / '成熟小弟嗲.png').convert('RGB')
-    poster = poster.crop((0, 0, poster.width, poster.height - 100))
-    poster.thumbnail((760, 1140), Image.Resampling.LANCZOS)
-    save_webp(poster, 'poster.webp', quality=86)
-
-    # 6. Round-ish app/plugin icon built from the big head.
+    # 5. Round-ish app/plugin icon built from the big head.
     size = 512
     gradient = Image.new('RGBA', (size, size), (0, 0, 0, 0))
     grad_pixels = np.zeros((size, size, 4), dtype=np.uint8)
